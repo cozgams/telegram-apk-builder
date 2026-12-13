@@ -6,18 +6,18 @@ The heavy source is cloned on GitHub's servers at build time — this repo only 
 
 ## One-time setup: your API keys
 
-1. Log in at <https://my.telegram.org> → **API development tools** → create an app.
+1. Log in at https://my.telegram.org -> API development tools -> create an app.
 2. Copy your **api_id** and **api_hash**.
-3. In this repo: **Settings → Secrets and variables → Actions → New repository secret**
-   - `TG_API_ID` → your api_id
-   - `TG_API_HASH` → your api_hash
+3. In this repo: **Settings -> Secrets and variables -> Actions -> New repository secret**
+   - TG_API_ID -> your api_id
+   - TG_API_HASH -> your api_hash
 
 Without real keys the APK still builds and installs, but logging in will fail.
 
 ## Build the APK
 
-1. **Actions → Build Telegram APK → Run workflow** (optionally set the app name).
-2. Wait ~30–60 minutes for the job to finish.
+1. **Actions -> Build Telegram APK -> Run workflow** (optionally set the app name).
+2. Wait ~30-60 minutes for the job to finish.
 3. Download **telegram-apk** from the run's Artifacts section, unzip, and install the APK
    on your phone (allow "install unknown apps").
 
